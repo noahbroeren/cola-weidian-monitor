@@ -34,7 +34,7 @@
       "name": "万用补差链接",
       "price": 999999.0,
       "sold": null,
-      "stock": 997620,
+      "stock": 997612,
       "url": "https://weidian.com/item.html?itemID=7696749159"
     },
     "7696761457": {
@@ -684,6 +684,15 @@
       "sold": null,
       "stock": 999999999,
       "url": "https://weidian.com/item.html?itemID=7906502883"
+    },
+    "7917572939": {
+      "id": "7917572939",
+      "image": "https://si.geilicdn.com/wdseller902045282414-145c000001a23092d7e60a239861_1320_1650.jpg",
+      "name": "明晚7.30全员释放-Celin 黑色凯旋门刺绣圆领长T",
+      "price": 168.0,
+      "sold": null,
+      "stock": 740,
+      "url": "https://weidian.com/item.html?itemID=7917572939"
     }
   },
   "shop_id": "1785487515"
