@@ -34,7 +34,7 @@
       "name": "万用补差链接",
       "price": 999999.0,
       "sold": null,
-      "stock": 997546,
+      "stock": 997544,
       "url": "https://weidian.com/item.html?itemID=7696749159"
     },
     "7696761457": {
@@ -67,7 +67,7 @@
     "7696802699": {
       "id": "7696802699",
       "image": "https://si.geilicdn.com/wdseller902045282414-17a8000001a2723aee5e0a1301d8_2560_3840.jpg",
-      "name": "今晚7.30补货上架-MINI CABLE 纯羊毛刺绣字母围脖",
+      "name": "Cola出品-MINI CABLE 纯羊毛刺绣字母围脖",
       "price": 198.0,
       "sold": null,
       "stock": 999999999,
@@ -169,7 +169,7 @@
       "name": "cola出品-PRD风格军绿色棒球领薄款排骨三星鹅绒羽绒服（现货 3天内发出）",
       "price": 868.0,
       "sold": null,
-      "stock": 999999999,
+      "stock": 0,
       "url": "https://weidian.com/item.html?itemID=7699847734"
     },
     "7708064461": {
@@ -207,15 +207,6 @@
       "sold": null,
       "stock": 999999999,
       "url": "https://weidian.com/item.html?itemID=7770540404"
-    },
-    "7780263391": {
-      "id": "7780263391",
-      "image": "https://si.geilicdn.com/pcitem902045282507-24be0000019f25dc84880a23038e_5143_5143.jpg",
-      "name": "Cola出品-RO风格25s侵权黑色小牛皮板鞋(新版RO非老款)",
-      "price": 728.0,
-      "sold": null,
-      "stock": 999999999,
-      "url": "https://weidian.com/item.html?itemID=7780263391"
     },
     "7781499211": {
       "id": "7781499211",
@@ -586,6 +577,15 @@
       "stock": 999999999,
       "url": "https://weidian.com/item.html?itemID=7879422247"
     },
+    "7881765457": {
+      "id": "7881765457",
+      "image": "https://si.geilicdn.com/pcitem902045282414-7518000001a19108d5640a230115_750_992.jpg",
+      "name": "双十一预售-Miu灰色羊绒桑蚕丝镂空提花针织拉链开衫（质感无敌的宝藏款）开始发货改地址私信客服",
+      "price": 868.0,
+      "sold": null,
+      "stock": 999999999,
+      "url": "https://weidian.com/item.html?itemID=7881765457"
+    },
     "7882011844": {
       "id": "7882011844",
       "image": "https://si.geilicdn.com/wdseller902045282414-6f31000001a24f31f8cf0a23012d_2560_4551.jpg",
@@ -616,7 +616,7 @@
     "7886315588": {
       "id": "7886315588",
       "image": "https://si.geilicdn.com/wdseller902045282414-0274000001a2552e6b010a210247_2560_4551.jpg",
-      "name": "今晚7.30释放剩余库存-Bal绿色格纹双环桑蚕丝薄款棉服",
+      "name": "Cola出品-Bal绿色格纹双环桑蚕丝薄款棉服",
       "price": 568.0,
       "sold": null,
       "stock": 999999999,
@@ -664,7 +664,7 @@
       "name": "Cola出品-Celin 黑色凯旋门刺绣圆领长T",
       "price": 168.0,
       "sold": null,
-      "stock": 310,
+      "stock": 307,
       "url": "https://weidian.com/item.html?itemID=7917572939"
     },
     "7926946979": {
