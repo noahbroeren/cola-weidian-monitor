@@ -34,7 +34,7 @@
       "name": "万用补差链接",
       "price": 999999.0,
       "sold": null,
-      "stock": 997486,
+      "stock": 997474,
       "url": "https://weidian.com/item.html?itemID=7696749159"
     },
     "7696761457": {
@@ -613,15 +613,6 @@
       "stock": 999999999,
       "url": "https://weidian.com/item.html?itemID=7882011844"
     },
-    "7883171863": {
-      "id": "7883171863",
-      "image": "https://si.geilicdn.com/pcitem902045282414-1a46000001a196294e6d0a2396f4-unadjust_990_1300.png?blur=100x100",
-      "name": "双十一预售-1风格 浮雕刺绣满印针织套头长袖白色 开始发货改地址私信客服",
-      "price": 428.0,
-      "sold": null,
-      "stock": 999999999,
-      "url": "https://weidian.com/item.html?itemID=7883171863"
-    },
     "7884754340": {
       "id": "7884754340",
       "image": "https://si.geilicdn.com/pcitem902045282637-774c000001a1816bdd3d0a2315ef_4219_4219.jpg",
@@ -673,7 +664,7 @@
       "name": "Cola出品-Celin 黑色凯旋门刺绣圆领长T",
       "price": 168.0,
       "sold": null,
-      "stock": 265,
+      "stock": 262,
       "url": "https://weidian.com/item.html?itemID=7917572939"
     },
     "7926946979": {
@@ -711,6 +702,24 @@
       "sold": null,
       "stock": 999999999,
       "url": "https://weidian.com/item.html?itemID=7929991076"
+    },
+    "7937862968": {
+      "id": "7937862968",
+      "image": "https://si.geilicdn.com/pcitem902045282637-5740000001a29c7bb3f80a13007f_4756_4756.jpg",
+      "name": "即将上架-小香26k双色拼接冷帽",
+      "price": 158.0,
+      "sold": null,
+      "stock": 999999999,
+      "url": "https://weidian.com/item.html?itemID=7937862968"
+    },
+    "7938403312": {
+      "id": "7938403312",
+      "image": "https://si.geilicdn.com/pcitem902045282637-02c2000001a2a17a0b810a130305-unadjust_800_1051.png",
+      "name": "双十一预售-1风格 浮雕刺绣满印针织套头长袖白色 开始发货改地址私信客服",
+      "price": 428.0,
+      "sold": null,
+      "stock": 999999999,
+      "url": "https://weidian.com/item.html?itemID=7938403312"
     }
   },
   "shop_id": "1785487515"
