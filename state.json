@@ -34,7 +34,7 @@
       "name": "万用补差链接",
       "price": 999999.0,
       "sold": null,
-      "stock": 997474,
+      "stock": 997469,
       "url": "https://weidian.com/item.html?itemID=7696749159"
     },
     "7696761457": {
@@ -664,7 +664,7 @@
       "name": "Cola出品-Celin 黑色凯旋门刺绣圆领长T",
       "price": 168.0,
       "sold": null,
-      "stock": 262,
+      "stock": 259,
       "url": "https://weidian.com/item.html?itemID=7917572939"
     },
     "7926946979": {
@@ -703,14 +703,41 @@
       "stock": 999999999,
       "url": "https://weidian.com/item.html?itemID=7929991076"
     },
+    "7937677454": {
+      "id": "7937677454",
+      "image": "https://si.geilicdn.com/wdseller902045282414-2000000001a2a1f5d9690a1300c7_2560_2560.jpg",
+      "name": "即将上架链接完善中-Bal黑色弧形膝部直筒牛仔裤",
+      "price": 388.0,
+      "sold": null,
+      "stock": 999999999,
+      "url": "https://weidian.com/item.html?itemID=7937677454"
+    },
     "7937862968": {
       "id": "7937862968",
       "image": "https://si.geilicdn.com/pcitem902045282637-5740000001a29c7bb3f80a13007f_4756_4756.jpg",
-      "name": "即将上架-小香26k双色拼接冷帽",
+      "name": "明晚7.30全员释放-小香26k双色拼接冷帽",
       "price": 158.0,
       "sold": null,
       "stock": 999999999,
       "url": "https://weidian.com/item.html?itemID=7937862968"
+    },
+    "7937912114": {
+      "id": "7937912114",
+      "image": "https://si.geilicdn.com/wdseller902045282414-618b000001a2a259c2780a23c2eb_1284_1712.jpg",
+      "name": "即将上架链接完善中-小马匹马棉绞花半高领刺绣拉链毛衣",
+      "price": 99999.0,
+      "sold": null,
+      "stock": 999999999,
+      "url": "https://weidian.com/item.html?itemID=7937912114"
+    },
+    "7938345128": {
+      "id": "7938345128",
+      "image": "https://si.geilicdn.com/wdseller902045282414-51d9000001a2a25b462a0a239674_1060_1484.jpg",
+      "name": "即将上架链接完善中-LP羊毛绞花圆领毛衣",
+      "price": 99999.0,
+      "sold": null,
+      "stock": 999999999,
+      "url": "https://weidian.com/item.html?itemID=7938345128"
     },
     "7938403312": {
       "id": "7938403312",
@@ -720,6 +747,15 @@
       "sold": null,
       "stock": 999999999,
       "url": "https://weidian.com/item.html?itemID=7938403312"
+    },
+    "7938683516": {
+      "id": "7938683516",
+      "image": "https://si.geilicdn.com/wdseller902045282414-5be9000001a2a2a04c4c0a1304ce_1320_1320.jpg",
+      "name": "即将上架-Guc风格蓝色马衔扣复古水洗牛仔裤",
+      "price": 99999.0,
+      "sold": null,
+      "stock": 999999999,
+      "url": "https://weidian.com/item.html?itemID=7938683516"
     }
   },
   "shop_id": "1785487515"
