@@ -691,7 +691,7 @@
       "name": "Cola出品-Celin 黑色凯旋门刺绣圆领长T",
       "price": 168.0,
       "sold": null,
-      "stock": 204,
+      "stock": 200,
       "url": "https://weidian.com/item.html?itemID=7917572939"
     },
     "7926946979": {
@@ -729,15 +729,6 @@
       "sold": null,
       "stock": 999999999,
       "url": "https://weidian.com/item.html?itemID=7929991076"
-    },
-    "7937611571": {
-      "id": "7937611571",
-      "image": "https://si.geilicdn.com/pcitem902045282637-6a49000001a2b1e783680a23a29e_1280_1280.jpg?blur=100x100",
-      "name": "元旦活动进行中- L风格羊毛三花立体刺绣针织冷帽",
-      "price": 178.0,
-      "sold": null,
-      "stock": 999999999,
-      "url": "https://weidian.com/item.html?itemID=7937611571"
     },
     "7937677454": {
       "id": "7937677454",
@@ -837,6 +828,15 @@
       "sold": null,
       "stock": 999999999,
       "url": "https://weidian.com/item.html?itemID=7942733666"
+    },
+    "7949086375": {
+      "id": "7949086375",
+      "image": "https://si.geilicdn.com/pcitem2039878472-0fc2000001a2d02c70f30a1301be_6071_6071.jpg",
+      "name": "元旦活动进行中- L风格羊毛三花立体刺绣针织冷帽",
+      "price": 178.0,
+      "sold": null,
+      "stock": 999999999,
+      "url": "https://weidian.com/item.html?itemID=7949086375"
     }
   },
   "shop_id": "1785487515"
